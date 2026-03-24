@@ -1,0 +1,11 @@
+<div class="header" >
+    <div>
+        <input type="text" name="title" id="" placeholder="Enter The Task..." [(ngModel)]="todo">
+        <button (click)="handleAddTask()">+</button>
+    </div>
+
+    <div>
+        <input type="search" placeholder="Search Tasks..." (input)="handleSearch($event.target.value)" name="" id="">
+    </div>
+
+</div>
